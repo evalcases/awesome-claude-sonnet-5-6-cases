@@ -14,8 +14,8 @@ The best real-world Claude Sonnet 5.6 outputs people posted, picked by [EvalCase
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code"><img src="assets/thumbs/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.jpg" width="200" alt="3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)"></a><br><a href="cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.md">3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)</a> · 👍 204</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle"><img src="assets/thumbs/abhinavflac-sonnet-5-6-pelican-riding-bicycle.jpg" width="200" alt="Animated Pelican Riding a Bicycle by Coastal Lighthouse"></a><br><a href="cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle.md">Animated Pelican Riding a Bicycle by Coastal Lighthouse</a> · 👍 71</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code"><img src="assets/thumbs/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.jpg" width="200" alt="3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)"></a><br><a href="cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.md">3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)</a> · 👍 206</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle"><img src="assets/thumbs/abhinavflac-sonnet-5-6-pelican-riding-bicycle.jpg" width="200" alt="Animated Pelican Riding a Bicycle by Coastal Lighthouse"></a><br><a href="cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle.md">Animated Pelican Riding a Bicycle by Coastal Lighthouse</a> · 👍 73</td>
 </tr>
 </table>
 
