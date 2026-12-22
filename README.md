@@ -1,0 +1,41 @@
+<a href="https://www.evalcases.com/models/claude-sonnet-5-6"><img src="assets/banner.png" width="100%" alt="Claude Sonnet 5.6 examples &amp; prompts on EvalCases"></a>
+
+# Awesome Claude Sonnet 5.6 cases: examples & prompts
+
+> “More thorough, more perceptive models for the work teams do most.” — [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6)
+
+The best real-world Claude Sonnet 5.6 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+
+**Vendor:** Anthropic  
+**Released:** 2026-12-20  
+**On EvalCases:** https://www.evalcases.com/models/claude-sonnet-5-6
+
+## Cases (2)
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code"><img src="assets/thumbs/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.jpg" width="200" alt="3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)"></a><br><a href="cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.md">3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)</a> · 👍 204</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle"><img src="assets/thumbs/abhinavflac-sonnet-5-6-pelican-riding-bicycle.jpg" width="200" alt="Animated Pelican Riding a Bicycle by Coastal Lighthouse"></a><br><a href="cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle.md">Animated Pelican Riding a Bicycle by Coastal Lighthouse</a> · 👍 71</td>
+</tr>
+</table>
+
+## Comparisons (4)
+
+Claude Sonnet 5.6 side by side with other models. Each comparison also appears in the other models' repos.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist"><img src="assets/thumbs/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.jpg" width="200" alt="Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison"></a><br><a href="comparisons/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.md">Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison</a> · 👍 76</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/anikacodes-sonnet-5-6-vs-opus-5-6-pelican-horse"><img src="assets/thumbs/anikacodes-sonnet-5-6-vs-opus-5-6-pelican-horse.jpg" width="200" alt="Claude Sonnet 5.6 vs. Claude Opus 5.6: Pelican Riding a Galloping Horse"></a><br><a href="comparisons/anikacodes-sonnet-5-6-vs-opus-5-6-pelican-horse.md">Claude Sonnet 5.6 vs. Claude Opus 5.6: Pelican Riding a Galloping Horse</a> · 👍 74</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave"><img src="assets/thumbs/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation"></a><br><a href="comparisons/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.md">Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation</a> · 👍 48</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/retrochainer-4way-fire-breathing-3d-dragon"><img src="assets/thumbs/retrochainer-4way-fire-breathing-3d-dragon.jpg" width="200" alt="Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon"></a><br><a href="comparisons/retrochainer-4way-fire-breathing-3d-dragon.md">Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon</a> · 👍 24</td>
+</tr>
+</table>
+
+## What gets in
+
+Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).
+
+## Credit and removal
+
+Prompts and outputs belong to their original authors; every file names the author and links the original post. If you are the author and want a case removed, [open an issue](https://github.com/evalcases/awesome-claude-sonnet-5-6-cases/issues/new).
