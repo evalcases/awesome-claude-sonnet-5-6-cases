@@ -19,16 +19,19 @@ The best real-world Claude Sonnet 5.6 outputs people posted, picked by [EvalCase
 </tr>
 </table>
 
-## Comparisons (4)
+## Comparisons (5)
 
 Claude Sonnet 5.6 side by side with other models. Each comparison also appears in the other models' repos.
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist"><img src="assets/thumbs/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.jpg" width="200" alt="Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison"></a><br><a href="comparisons/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.md">Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison</a> · 👍 76</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave"><img src="assets/thumbs/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation"></a><br><a href="comparisons/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.md">Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation</a> · 👍 48</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave"><img src="assets/thumbs/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation"></a><br><a href="comparisons/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.md">Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation</a> · 👍 183</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist"><img src="assets/thumbs/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.jpg" width="200" alt="Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison"></a><br><a href="comparisons/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.md">Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison</a> · 👍 109</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/anikacodes-sonnet-5-6-vs-opus-5-6-pelican-horse"><img src="assets/thumbs/anikacodes-sonnet-5-6-vs-opus-5-6-pelican-horse.jpg" width="200" alt="Claude Sonnet 5.6 vs. Claude Opus 5.6: Pelican Riding a Galloping Horse"></a><br><a href="comparisons/anikacodes-sonnet-5-6-vs-opus-5-6-pelican-horse.md">Claude Sonnet 5.6 vs. Claude Opus 5.6: Pelican Riding a Galloping Horse</a> · 👍 74</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/retrochainer-4way-fire-breathing-3d-dragon"><img src="assets/thumbs/retrochainer-4way-fire-breathing-3d-dragon.jpg" width="200" alt="Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon"></a><br><a href="comparisons/retrochainer-4way-fire-breathing-3d-dragon.md">Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon</a> · 👍 24</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/retrochainer-4way-fire-breathing-3d-dragon"><img src="assets/thumbs/retrochainer-4way-fire-breathing-3d-dragon.jpg" width="200" alt="Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon"></a><br><a href="comparisons/retrochainer-4way-fire-breathing-3d-dragon.md">Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon</a> · 👍 44</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint"><img src="assets/thumbs/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js"></a><br><a href="comparisons/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.md">Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js</a> · 👍 30</td>
 </tr>
 </table>
 
