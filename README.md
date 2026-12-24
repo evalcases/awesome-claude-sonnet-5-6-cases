@@ -19,7 +19,7 @@ The best real-world Claude Sonnet 5.6 outputs people posted, picked by [EvalCase
 </tr>
 </table>
 
-## Comparisons (12)
+## Comparisons (13)
 
 Claude Sonnet 5.6 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -27,7 +27,7 @@ Claude Sonnet 5.6 side by side with other models. Each comparison also appears i
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave"><img src="assets/thumbs/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation"></a><br><a href="comparisons/envoldev-opus-5-6-sonnet-5-6-astra-fable-emerald-wave.md">Opus 5.6 vs. Sonnet 5.6 vs. GPT-6.3 Astra vs. Fable 5.2: Emerald Wave Simulation</a> · 👍 192</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/four-model-demo-grid-sonnet-opus-astra-comparison"><img src="assets/thumbs/four-model-demo-grid-sonnet-opus-astra-comparison.jpg" width="200" alt="Demo Grid: Sonnet 5.6, Opus 5.6, Opus 5.5 and GPT 6.3 Astra"></a><br><a href="comparisons/four-model-demo-grid-sonnet-opus-astra-comparison.md">Demo Grid: Sonnet 5.6, Opus 5.6, Opus 5.5 and GPT 6.3 Astra</a> · 👍 150</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/explorable-sky-city-opus-sonnet-astra-comparison"><img src="assets/thumbs/explorable-sky-city-opus-sonnet-astra-comparison.jpg" width="200" alt="Explorable City in the Sky Built by Astra 6.3, Opus 5.6 and Sonnet 5.6"></a><br><a href="comparisons/explorable-sky-city-opus-sonnet-astra-comparison.md">Explorable City in the Sky Built by Astra 6.3, Opus 5.6 and Sonnet 5.6</a> · 👍 121</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/explorable-sky-city-opus-sonnet-astra-comparison"><img src="assets/thumbs/explorable-sky-city-opus-sonnet-astra-comparison.jpg" width="200" alt="Explorable City in the Sky Built by Astra 6.3, Opus 5.6 and Sonnet 5.6"></a><br><a href="comparisons/explorable-sky-city-opus-sonnet-astra-comparison.md">Explorable City in the Sky Built by Astra 6.3, Opus 5.6 and Sonnet 5.6</a> · 👍 124</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist"><img src="assets/thumbs/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.jpg" width="200" alt="Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison"></a><br><a href="comparisons/aiscreening-sonnet-5-6-vs-helium-hydrogen-sonnet-5-5-cyclist.md">Claude Sonnet 5.6 vs. Gemini 4 Helium vs. Hydrogen vs. Sonnet 5.5: Cyclist Comparison</a> · 👍 111</td>
 </tr>
 <tr>
@@ -39,7 +39,10 @@ Claude Sonnet 5.6 side by side with other models. Each comparison also appears i
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/retrochainer-4way-fire-breathing-3d-dragon"><img src="assets/thumbs/retrochainer-4way-fire-breathing-3d-dragon.jpg" width="200" alt="Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon"></a><br><a href="comparisons/retrochainer-4way-fire-breathing-3d-dragon.md">Opus 5.6 vs. GPT-6.3 Astra vs. Sonnet 5.6 vs. Opus 5.5: Fire-Breathing 3D Dragon</a> · 👍 44</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pixel-game-scene-neon-opus-sonnet-astra-comparison"><img src="assets/thumbs/pixel-game-scene-neon-opus-sonnet-astra-comparison.jpg" width="200" alt="Same Pixel-Art Game Scene by Gemini 4 Neon, Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra"></a><br><a href="comparisons/pixel-game-scene-neon-opus-sonnet-astra-comparison.md">Same Pixel-Art Game Scene by Gemini 4 Neon, Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra</a> · 👍 52</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sales-strategy-slides-sonnet-vs-opus-5-6"><img src="assets/thumbs/sales-strategy-slides-sonnet-vs-opus-5-6.jpg" width="200" alt="Sales Strategy Slide Generation: Sonnet 5.6 vs Opus 5.6"></a><br><a href="comparisons/sales-strategy-slides-sonnet-vs-opus-5-6.md">Sales Strategy Slide Generation: Sonnet 5.6 vs Opus 5.6</a> · 👍 31</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/srikanthvaluri-opus-5-6-sonnet-5-6-astra-running-fox"><img src="assets/thumbs/srikanthvaluri-opus-5-6-sonnet-5-6-astra-running-fox.jpg" width="200" alt="Claude Opus 5.6 vs. Claude Sonnet 5.6 vs. GPT-6.3 Astra: Running Fox Animation"></a><br><a href="comparisons/srikanthvaluri-opus-5-6-sonnet-5-6-astra-running-fox.md">Claude Opus 5.6 vs. Claude Sonnet 5.6 vs. GPT-6.3 Astra: Running Fox Animation</a> · 👍 31</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint"><img src="assets/thumbs/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js"></a><br><a href="comparisons/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.md">Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js</a> · 👍 30</td>
 </tr>
 </table>
