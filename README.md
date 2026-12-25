@@ -16,11 +16,12 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 
 - **[Full prompt included] Animated Pelican Riding a Bicycle by Coastal Lighthouse** — Claude Sonnet 5.6 · Animation & video · [View & copy prompt](https://www.evalcases.com/cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle)
 
-## Cases (2)
+## Cases (3)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code"><img src="assets/thumbs/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.jpg" width="200" alt="3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)"></a><br><a href="cases/0xtobiet-sonnet-5-6-3d-canyon-waterfall-code.md">3D Mountain Canyon &amp; Waterfalls Built 100% in Code (No Blender)</a> · 👍 205</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sonnet-5-6-autumn-lake-four-stacks"><img src="assets/thumbs/sonnet-5-6-autumn-lake-four-stacks.jpg" width="200" alt="Autumn Lake Built in Python, C++, Three.js, and Blender"></a><br><a href="cases/sonnet-5-6-autumn-lake-four-stacks.md">Autumn Lake Built in Python, C++, Three.js, and Blender</a> · 👍 82</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle"><img src="assets/thumbs/abhinavflac-sonnet-5-6-pelican-riding-bicycle.jpg" width="200" alt="Animated Pelican Riding a Bicycle by Coastal Lighthouse"></a><br><a href="cases/abhinavflac-sonnet-5-6-pelican-riding-bicycle.md">Animated Pelican Riding a Bicycle by Coastal Lighthouse</a> · 👍 73<br><small>Full prompt included</small></td>
 </tr>
 </table>
