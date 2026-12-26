@@ -10,7 +10,7 @@ Claude Sonnet 5.6 built the same autumn lake scene four ways: Python, C++, Three
 | Category | [3D worlds](https://www.evalcases.com/categories/world-3d) |
 | Tags | Blender, Python, Three.js |
 | Author | [@thehypedotnews](https://x.com/thehypedotnews) |
-| Original post | 8.2k views · 82 likes · 11 reposts · 78 bookmarks · 0 replies (as of 2026-12-25) |
+| Original post | 8.3k views · 82 likes · 11 reposts · 79 bookmarks · 0 replies (as of 2026-12-26) |
 
 ## Output
 
