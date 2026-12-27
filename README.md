@@ -26,7 +26,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
-## Comparisons (17)
+## Comparisons (19)
 
 Claude Sonnet 5.6 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -52,10 +52,12 @@ Claude Sonnet 5.6 side by side with other models. Each comparison also appears i
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/ruby-ascent-rocket-launch-opus-sonnet-astra-comparison"><img src="assets/thumbs/ruby-ascent-rocket-launch-opus-sonnet-astra-comparison.jpg" width="200" alt="Ruby Ascent Rocket Launch: Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra"></a><br><a href="comparisons/ruby-ascent-rocket-launch-opus-sonnet-astra-comparison.md">Ruby Ascent Rocket Launch: Opus 5.6, Sonnet 5.6 and GPT-6.3 Astra</a> · 👍 42</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/sales-strategy-slides-sonnet-vs-opus-5-6"><img src="assets/thumbs/sales-strategy-slides-sonnet-vs-opus-5-6.jpg" width="200" alt="Sales Strategy Slide Generation: Sonnet 5.6 vs Opus 5.6"></a><br><a href="comparisons/sales-strategy-slides-sonnet-vs-opus-5-6.md">Sales Strategy Slide Generation: Sonnet 5.6 vs Opus 5.6</a> · 👍 31</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-christmas-eve"><img src="assets/thumbs/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-christmas-eve.jpg" width="200" alt="Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra Christmas Eve 3D Scene"></a><br><a href="comparisons/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-christmas-eve.md">Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra Christmas Eve 3D Scene</a> · 👍 39</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/srikanthvaluri-opus-5-6-sonnet-5-6-astra-running-fox"><img src="assets/thumbs/srikanthvaluri-opus-5-6-sonnet-5-6-astra-running-fox.jpg" width="200" alt="Claude Opus 5.6 vs. Claude Sonnet 5.6 vs. GPT-6.3 Astra: Running Fox Animation"></a><br><a href="comparisons/srikanthvaluri-opus-5-6-sonnet-5-6-astra-running-fox.md">Claude Opus 5.6 vs. Claude Sonnet 5.6 vs. GPT-6.3 Astra: Running Fox Animation</a> · 👍 31</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint"><img src="assets/thumbs/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js"></a><br><a href="comparisons/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.md">Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js</a> · 👍 31</td>
 </tr>
 <tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint"><img src="assets/thumbs/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js"></a><br><a href="comparisons/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.md">Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js</a> · 👍 31</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-mountain-train"><img src="assets/thumbs/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-mountain-train.jpg" width="200" alt="Mountain Train: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra"></a><br><a href="comparisons/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-mountain-train.md">Mountain Train: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra</a> · 👍 15</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/red-wheel-snow-train-sonnet-opus-astra"><img src="assets/thumbs/red-wheel-snow-train-sonnet-opus-astra.jpg" width="200" alt="Snow Train on a Mountain Railway: Sonnet 5.6 vs Opus 5.6 vs GPT-6.3 Astra"></a><br><a href="comparisons/red-wheel-snow-train-sonnet-opus-astra.md">Snow Train on a Mountain Railway: Sonnet 5.6 vs Opus 5.6 vs GPT-6.3 Astra</a> · 👍 13</td>
 </tr>
 </table>
