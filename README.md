@@ -57,8 +57,8 @@ Claude Sonnet 5.6 side by side with other models. Each comparison also appears i
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint"><img src="assets/thumbs/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.jpg" width="200" alt="Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js"></a><br><a href="comparisons/latentoperatorx-opus-5-6-sonnet-5-6-opus-5-5-cheetah-sprint.md">Opus 5.6 vs. Sonnet 5.6 vs. Opus 5.5: Cheetah at Full Sprint in Three.js</a> · 👍 31</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/red-wheel-snow-train-sonnet-opus-astra"><img src="assets/thumbs/red-wheel-snow-train-sonnet-opus-astra.jpg" width="200" alt="Snow Train on a Mountain Railway: Sonnet 5.6 vs Opus 5.6 vs GPT-6.3 Astra"></a><br><a href="comparisons/red-wheel-snow-train-sonnet-opus-astra.md">Snow Train on a Mountain Railway: Sonnet 5.6 vs Opus 5.6 vs GPT-6.3 Astra</a> · 👍 15</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-mountain-train"><img src="assets/thumbs/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-mountain-train.jpg" width="200" alt="Mountain Train: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra"></a><br><a href="comparisons/opus-5-6-vs-sonnet-5-6-vs-astra-6-3-mountain-train.md">Mountain Train: Opus 5.6 vs Sonnet 5.6 vs GPT-6.3 Astra</a> · 👍 15</td>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/red-wheel-snow-train-sonnet-opus-astra"><img src="assets/thumbs/red-wheel-snow-train-sonnet-opus-astra.jpg" width="200" alt="Snow Train on a Mountain Railway: Sonnet 5.6 vs Opus 5.6 vs GPT-6.3 Astra"></a><br><a href="comparisons/red-wheel-snow-train-sonnet-opus-astra.md">Snow Train on a Mountain Railway: Sonnet 5.6 vs Opus 5.6 vs GPT-6.3 Astra</a> · 👍 13</td>
 </tr>
 </table>
 
